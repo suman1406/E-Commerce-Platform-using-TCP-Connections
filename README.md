@@ -163,11 +163,3 @@ The following table provides an overview of the TCP connections available:
 3. For any issues, refer to the logs generated during the server-client operations.
 
 ---
-
-## Engineering notes and safety
-
-- `tcp_server.py`: socket server, SQLite state and request handling.
-- `tcp_client.py`: interactive client operations and performance records.
-- `perform.py`: repeatable performance experiments and plots across network conditions.
-
-This is a controlled academic networking exercise, not a deployable commerce service. The network experiment can change traffic-control settings; use a disposable VM/lab interface that you own or have permission to modify. The socket protocol uses Python pickle serialization, which must never be used to deserialize untrusted external input. Do not publish the server to the public internet or use real credentials/payment data. No general throughput or latency guarantee is implied by the example measurements.
